@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "114804433021",
+    "project_id": "parking-app-fdd8f",
+    "storage_bucket": "parking-app-fdd8f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114804433021:android:1c5b6b9e3afc450b71d114",
+        "android_client_info": {
+          "package_name": "com.smartpark.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9cHPmSCkxSJ3ZuMOkrAg3y4DRHH1PSdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
